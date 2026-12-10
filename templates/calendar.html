@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar | TaskFlow</title>
+  <link rel="stylesheet" href="/styles.css?v=4" />
+</head>
+<body data-tasklane-page="calendar">
+  <main class="dashboard-view standalone-view">
+    <header class="topbar">
+      <a class="brand-line" href="index.html"><span class="brand-mark">✓</span> TaskFlow</a>
+      <div class="top-actions"><a class="page-link" href="my-tasks.html">My tasks</a><div class="avatar">AR</div></div>
+    </header>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="profile"><div class="avatar large">AR</div><div><strong>Alex Rivera</strong><span>Product team</span></div></div>
+        <nav>
+          <p class="nav-label">WORKSPACE</p>
+          <a href="index.html"><span>▦</span> Overview</a>
+          <a href="my-tasks.html"><span>☷</span> My tasks</a>
+          <a class="active" href="calendar.html"><span>◷</span> Calendar</a>
+        </nav>
+        <div class="sidebar-bottom"><a href="index.html"><span>↩</span> Back to overview</a></div>
+      </aside>
+      <div class="dashboard-content">
+        <div class="calendar-shell">
+          <input class="month-state" type="radio" name="calendar-month" id="month-november" checked />
+          <input class="month-state" type="radio" name="calendar-month" id="month-december" />
+          <section class="panel calendar-panel">
+            <div class="panel-heading calendar-toolbar">
+              <div><p class="eyebrow">WORKSPACE</p><h2>Calendar</h2><p class="muted"><span class="month-name november-name">November 2026</span><span class="month-name december-name">December 2026</span> · Tasks scheduled by due date</p></div>
+              <div class="calendar-controls" aria-label="Calendar navigation">
+                <label class="icon-button previous-month" for="month-november" aria-label="Previous month">‹</label>
+                <label class="secondary-button today-button" for="month-november">Today</label>
+                <label class="icon-button next-month" for="month-december" aria-label="Next month">›</label>
+              </div>
+            </div>
+            <div class="cal-legend"><span><b class="priority high">High</b></span><span><b class="priority medium">Medium</b></span><span><b class="priority low">Low</b></span></div>
+            <div class="calendar-grid month-view november-view" aria-label="November 2026 calendar">
+              <div class="cal-head">Mon</div><div class="cal-head">Tue</div><div class="cal-head">Wed</div><div class="cal-head">Thu</div><div class="cal-head">Fri</div><div class="cal-head">Sat</div><div class="cal-head">Sun</div>
+              <div class="cal-day muted-day"><span class="day-num">26</span></div><div class="cal-day muted-day"><span class="day-num">27</span></div><div class="cal-day muted-day"><span class="day-num">28</span></div><div class="cal-day muted-day"><span class="day-num">29</span></div><div class="cal-day muted-day"><span class="day-num">30</span></div><div class="cal-day muted-day"><span class="day-num">31</span></div><div class="cal-day"><span class="day-num">1</span></div>
+              <div class="cal-day"><span class="day-num">2</span></div><div class="cal-day"><span class="day-num">3</span></div><div class="cal-day"><span class="day-num">4</span></div><div class="cal-day"><span class="day-num">5</span></div><div class="cal-day"><span class="day-num">6</span></div><div class="cal-day"><span class="day-num">7</span></div><div class="cal-day"><span class="day-num">8</span></div>
+              <div class="cal-day"><span class="day-num">9</span></div><div class="cal-day"><span class="day-num">10</span></div><div class="cal-day"><span class="day-num">11</span></div><div class="cal-day"><span class="day-num">12</span></div><div class="cal-day"><span class="day-num">13</span></div><div class="cal-day"><span class="day-num">14</span></div><div class="cal-day"><span class="day-num">15</span></div>
+              <div class="cal-day"><span class="day-num">16</span></div><div class="cal-day"><span class="day-num">17</span></div><div class="cal-day"><span class="day-num">18</span></div><div class="cal-day"><span class="day-num">19</span></div><div class="cal-day"><span class="day-num">20</span></div><div class="cal-day"><span class="day-num">21</span></div><div class="cal-day"><span class="day-num">22</span></div>
+              <div class="cal-day"><span class="day-num">23</span></div><div class="cal-day"><span class="day-num">24</span><div class="cal-event low">Update onboarding flow</div></div><div class="cal-day"><span class="day-num">25</span></div><div class="cal-day"><span class="day-num">26</span><div class="cal-event low">Audit social assets</div></div><div class="cal-day"><span class="day-num">27</span><div class="cal-event high">Fix responsive nav</div></div><div class="cal-day is-today"><span class="day-num">28 <em>Today</em></span><div class="cal-event high">Homepage wireframes</div><div class="cal-event medium">Review Q4 brief</div></div><div class="cal-day"><span class="day-num">29</span><div class="cal-event medium">Test push notifications</div><div class="cal-event low">Sprint planning notes</div></div>
+              <div class="cal-day"><span class="day-num">30</span></div><div class="cal-day muted-day"><span class="day-num">1</span></div><div class="cal-day muted-day"><span class="day-num">2</span></div><div class="cal-day muted-day"><span class="day-num">3</span></div><div class="cal-day muted-day"><span class="day-num">4</span></div><div class="cal-day muted-day"><span class="day-num">5</span></div><div class="cal-day muted-day"><span class="day-num">6</span></div>
+            </div>
+            <div class="calendar-grid month-view december-view" aria-label="December 2026 calendar">
+              <div class="cal-head">Mon</div><div class="cal-head">Tue</div><div class="cal-head">Wed</div><div class="cal-head">Thu</div><div class="cal-head">Fri</div><div class="cal-head">Sat</div><div class="cal-head">Sun</div>
+              <div class="cal-day muted-day"><span class="day-num">30</span></div><div class="cal-day"><span class="day-num">1</span></div><div class="cal-day"><span class="day-num">2</span></div><div class="cal-day"><span class="day-num">3</span></div><div class="cal-day"><span class="day-num">4</span></div><div class="cal-day"><span class="day-num">5</span></div><div class="cal-day"><span class="day-num">6</span></div>
+              <div class="cal-day"><span class="day-num">7</span></div><div class="cal-day"><span class="day-num">8</span></div><div class="cal-day"><span class="day-num">9</span></div><div class="cal-day"><span class="day-num">10</span></div><div class="cal-day"><span class="day-num">11</span></div><div class="cal-day"><span class="day-num">12</span></div><div class="cal-day"><span class="day-num">13</span></div>
+              <div class="cal-day"><span class="day-num">14</span></div><div class="cal-day"><span class="day-num">15</span></div><div class="cal-day"><span class="day-num">16</span></div><div class="cal-day"><span class="day-num">17</span></div><div class="cal-day"><span class="day-num">18</span></div><div class="cal-day"><span class="day-num">19</span></div><div class="cal-day"><span class="day-num">20</span></div>
+              <div class="cal-day"><span class="day-num">21</span></div><div class="cal-day"><span class="day-num">22</span></div><div class="cal-day"><span class="day-num">23</span></div><div class="cal-day"><span class="day-num">24</span></div><div class="cal-day"><span class="day-num">25</span></div><div class="cal-day"><span class="day-num">26</span></div><div class="cal-day"><span class="day-num">27</span></div>
+              <div class="cal-day"><span class="day-num">28</span></div><div class="cal-day"><span class="day-num">29</span></div><div class="cal-day"><span class="day-num">30</span></div><div class="cal-day"><span class="day-num">31</span></div><div class="cal-day muted-day"><span class="day-num">1</span></div><div class="cal-day muted-day"><span class="day-num">2</span></div><div class="cal-day muted-day"><span class="day-num">3</span></div>
+            </div>
+          </section>
+        </div>
+        <p class="calendar-note">Calendar entries use each task's scheduled due date.</p>
+      </div>
+    </div>
+  </main>
+  <script src="/pages.js?v=1" defer></script>
+</body>
+</html>

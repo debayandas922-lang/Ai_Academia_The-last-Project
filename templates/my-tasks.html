@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tasks | TaskFlow</title>
+  <link rel="stylesheet" href="/styles.css?v=4" />
+</head>
+<body data-tasklane-page="my-tasks">
+  <main class="dashboard-view standalone-view">
+    <header class="topbar">
+      <a class="brand-line" href="index.html"><span class="brand-mark">✓</span> TaskFlow</a>
+      <div class="top-actions"><a class="page-link" href="calendar.html">Calendar</a><div class="avatar">AR</div></div>
+    </header>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="profile"><div class="avatar large">AR</div><div><strong>Alex Rivera</strong><span>Product team</span></div></div>
+        <nav>
+          <p class="nav-label">WORKSPACE</p>
+          <a href="index.html"><span>▦</span> Overview</a>
+          <a class="active" href="my-tasks.html"><span>☷</span> My tasks</a>
+          <a href="calendar.html"><span>◷</span> Calendar</a>
+        </nav>
+        <div class="sidebar-bottom"><a href="index.html"><span>↩</span> Back to overview</a></div>
+      </aside>
+      <div class="dashboard-content">
+        <div class="page-heading">
+          <div><p class="eyebrow">WORKSPACE</p><h1>My tasks</h1><p class="muted">Manage work by status and keep due dates in view.</p></div>
+          <a class="primary-button compact" href="calendar.html">Open calendar <span>→</span></a>
+        </div>
+        <section class="task-columns css-task-board" aria-label="Tasks by status">
+          <section class="task-column">
+            <div class="column-head" data-status="pending"><h3>Pending</h3></div>
+            <article class="task-card" data-task="nav-overflow">
+              <input class="task-state pending-state" type="radio" name="nav-overflow-status" id="nav-overflow-pending" checked />
+              <input class="task-state accepted-state" type="radio" name="nav-overflow-status" id="nav-overflow-accepted" />
+              <input class="task-state completed-state" type="radio" name="nav-overflow-status" id="nav-overflow-completed" />
+              <input class="task-delete" type="checkbox" id="nav-overflow-delete" />
+              <div class="card-top"><span class="project-tag"><i class="dot violet"></i>Website redesign</span><b class="priority high">High</b></div>
+              <h4>Fix responsive nav overflow</h4>
+              <p class="task-desc">Resolve horizontal scrolling on tablet breakpoints and align sidebar icons.</p>
+              <div class="card-meta"><span>Due: Nov 27</span><span class="status-indicator pending">Pending</span><span class="status-indicator accepted">Accepted</span><span class="status-indicator completed">Completed</span></div>
+              <div class="card-actions">
+                <label class="btn-act status-control pending-control" for="nav-overflow-pending">Pending</label>
+                <label class="btn-act status-control accept-control" for="nav-overflow-accepted"><span class="action-label">Accept</span><span class="status-label">Accepted</span></label>
+                <label class="btn-act status-control complete-control" for="nav-overflow-completed"><span class="action-label">Complete</span><span class="status-label">Completed</span></label>
+                <label class="btn-act delete" for="nav-overflow-delete">Delete</label>
+              </div>
+            </article>
+            <article class="task-card" data-task="social-assets">
+              <input class="task-state pending-state" type="radio" name="social-assets-status" id="social-assets-pending" checked />
+              <input class="task-state accepted-state" type="radio" name="social-assets-status" id="social-assets-accepted" />
+              <input class="task-state completed-state" type="radio" name="social-assets-status" id="social-assets-completed" />
+              <input class="task-delete" type="checkbox" id="social-assets-delete" />
+              <div class="card-top"><span class="project-tag"><i class="dot orange"></i>Marketing launch</span><b class="priority low">Low</b></div>
+              <h4>Audit social media assets</h4>
+              <p class="task-desc">Verify aspect ratios and brand typography across Q4 campaign banners.</p>
+              <div class="card-meta"><span>Due: Nov 26</span><span class="status-indicator pending">Pending</span><span class="status-indicator accepted">Accepted</span><span class="status-indicator completed">Completed</span></div>
+              <div class="card-actions">
+                <label class="btn-act status-control pending-control" for="social-assets-pending">Pending</label>
+                <label class="btn-act status-control accept-control" for="social-assets-accepted"><span class="action-label">Accept</span><span class="status-label">Accepted</span></label>
+                <label class="btn-act status-control complete-control" for="social-assets-completed"><span class="action-label">Complete</span><span class="status-label">Completed</span></label>
+                <label class="btn-act delete" for="social-assets-delete">Delete</label>
+              </div>
+            </article>
+          </section>
+          <section class="task-column">
+            <div class="column-head" data-status="accepted"><h3>Accepted</h3></div>
+            <article class="task-card" data-task="homepage-wireframes">
+              <input class="task-state pending-state" type="radio" name="homepage-wireframes-status" id="homepage-wireframes-pending" />
+              <input class="task-state accepted-state" type="radio" name="homepage-wireframes-status" id="homepage-wireframes-accepted" checked />
+              <input class="task-state completed-state" type="radio" name="homepage-wireframes-status" id="homepage-wireframes-completed" />
+              <input class="task-delete" type="checkbox" id="homepage-wireframes-delete" />
+              <div class="card-top"><span class="project-tag"><i class="dot violet"></i>Website redesign</span><b class="priority high">High</b></div>
+              <h4>Finalize homepage wireframes</h4>
+              <p class="task-desc">Lock hero section layout, CTA hierarchy, and hand off Figma specs to frontend.</p>
+              <div class="card-meta"><span>Due: Nov 28</span><span class="status-indicator pending">Pending</span><span class="status-indicator accepted">Accepted</span><span class="status-indicator completed">Completed</span></div>
+              <div class="card-actions">
+                <label class="btn-act status-control pending-control" for="homepage-wireframes-pending">Pending</label>
+                <label class="btn-act status-control accept-control" for="homepage-wireframes-accepted"><span class="action-label">Accept</span><span class="status-label">Accepted</span></label>
+                <label class="btn-act status-control complete-control" for="homepage-wireframes-completed"><span class="action-label">Complete</span><span class="status-label">Completed</span></label>
+                <label class="btn-act delete" for="homepage-wireframes-delete">Delete</label>
+              </div>
+            </article>
+            <article class="task-card" data-task="campaign-brief">
+              <input class="task-state pending-state" type="radio" name="campaign-brief-status" id="campaign-brief-pending" />
+              <input class="task-state accepted-state" type="radio" name="campaign-brief-status" id="campaign-brief-accepted" checked />
+              <input class="task-state completed-state" type="radio" name="campaign-brief-status" id="campaign-brief-completed" />
+              <input class="task-delete" type="checkbox" id="campaign-brief-delete" />
+              <div class="card-top"><span class="project-tag"><i class="dot orange"></i>Marketing launch</span><b class="priority medium">Medium</b></div>
+              <h4>Review Q4 campaign brief</h4>
+              <p class="task-desc">Confirm target KPIs, ad spend split, and sign off on launch email copy.</p>
+              <div class="card-meta"><span>Due: Nov 28</span><span class="status-indicator pending">Pending</span><span class="status-indicator accepted">Accepted</span><span class="status-indicator completed">Completed</span></div>
+              <div class="card-actions">
+                <label class="btn-act status-control pending-control" for="campaign-brief-pending">Pending</label>
+                <label class="btn-act status-control accept-control" for="campaign-brief-accepted"><span class="action-label">Accept</span><span class="status-label">Accepted</span></label>
+                <label class="btn-act status-control complete-control" for="campaign-brief-completed"><span class="action-label">Complete</span><span class="status-label">Completed</span></label>
+                <label class="btn-act delete" for="campaign-brief-delete">Delete</label>
+              </div>
+            </article>
+            <article class="task-card" data-task="push-notifications">
+              <input class="task-state pending-state" type="radio" name="push-notifications-status" id="push-notifications-pending" />
+              <input class="task-state accepted-state" type="radio" name="push-notifications-status" id="push-notifications-accepted" checked />
+              <input class="task-state completed-state" type="radio" name="push-notifications-status" id="push-notifications-completed" />
+              <input class="task-delete" type="checkbox" id="push-notifications-delete" />
+              <div class="card-top"><span class="project-tag"><i class="dot mint"></i>Mobile app</span><b class="priority medium">Medium</b></div>
+              <h4>Test push notification flow</h4>
+              <p class="task-desc">Run end-to-end tests on Android and iOS staging builds for reminder alerts.</p>
+              <div class="card-meta"><span>Due: Nov 29</span><span class="status-indicator pending">Pending</span><span class="status-indicator accepted">Accepted</span><span class="status-indicator completed">Completed</span></div>
+              <div class="card-actions">
+                <label class="btn-act status-control pending-control" for="push-notifications-pending">Pending</label>
+                <label class="btn-act status-control accept-control" for="push-notifications-accepted"><span class="action-label">Accept</span><span class="status-label">Accepted</span></label>
+                <label class="btn-act status-control complete-control" for="push-notifications-completed"><span class="action-label">Complete</span><span class="status-label">Completed</span></label>
+                <label class="btn-act delete" for="push-notifications-delete">Delete</label>
+              </div>
+            </article>
+          </section>
+          <section class="task-column">
+            <div class="column-head" data-status="completed"><h3>Completed</h3></div>
+            <article class="task-card" data-task="sprint-notes">
+              <input class="task-state pending-state" type="radio" name="sprint-notes-status" id="sprint-notes-pending" />
+              <input class="task-state accepted-state" type="radio" name="sprint-notes-status" id="sprint-notes-accepted" />
+              <input class="task-state completed-state" type="radio" name="sprint-notes-status" id="sprint-notes-completed" checked />
+              <input class="task-delete" type="checkbox" id="sprint-notes-delete" />
+              <div class="card-top"><span class="project-tag"><i class="dot blue"></i>Product team</span><b class="priority low">Low</b></div>
+              <h4>Prepare sprint planning notes</h4>
+              <p class="task-desc">Summarize velocity metrics and draft backlog priorities for Monday standup.</p>
+              <div class="card-meta"><span>Due: Nov 29</span><span class="status-indicator pending">Pending</span><span class="status-indicator accepted">Accepted</span><span class="status-indicator completed">Completed</span></div>
+              <div class="card-actions">
+                <label class="btn-act status-control pending-control" for="sprint-notes-pending">Pending</label>
+                <label class="btn-act status-control accept-control" for="sprint-notes-accepted"><span class="action-label">Accept</span><span class="status-label">Accepted</span></label>
+                <label class="btn-act status-control complete-control" for="sprint-notes-completed"><span class="action-label">Complete</span><span class="status-label">Completed</span></label>
+                <label class="btn-act delete" for="sprint-notes-delete">Delete</label>
+              </div>
+            </article>
+          </section>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="/pages.js?v=1" defer></script>
+</body>
+</html>
